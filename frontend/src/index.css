@@ -1,0 +1,130 @@
+:root {
+    --red: #e63946;
+    --blue: #1d3557;
+    --blue-bright: #457b9d;
+    --black: #0d0d0d;
+    --white: #f1faee;
+}
+
+body {
+    
+    color: var(--white);
+    font-family: 'Segoe UI', sans-serif;
+    background: 
+    radial-gradient(ellipse at top right, #1d3557 0%, transparent 50%),
+    radial-gradient(ellipse at top right, #6a0572 0%, transparent 60%),
+    radial-gradient(ellipse at 0% 100%, #1d3557 0%, transparent 30%),
+    #0d0d0d;
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+button {
+    background-color: var(--red);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 16px;
+}
+
+
+input {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: white;
+    padding: 8px 12px;
+    width: 100%;
+    display: block;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.dashboard {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.workout-form {
+    background: #1a1a1a;
+    border-radius: 12px;
+    border: 1px solid #333;
+    box-shadow: 0 0 20px rgba(29,  53, 87, 0.3);
+    padding: 24px;
+    margin-bottom: 32px;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+
+}
+.workout-form button {
+    flex-shrink: 0;
+    align-self: flex-end;
+}
+
+.workout-form input {
+    min-width: 200px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+}
+
+.workout-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.workout-card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-left: 4px solid var(--red);
+}
+
+.workout-card:hover {
+    background: #222;
+}
